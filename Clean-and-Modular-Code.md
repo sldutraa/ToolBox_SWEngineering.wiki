@@ -11,6 +11,7 @@
 [Additional Code Layout best practices](https://peps.python.org/pep-0008/#code-lay-out)
 
 
+
 **Modular Code** adds on to a clean code, it uses the principles of functions and modules written in a generic manner to be reused into the same file or even in different files import. (DRY - Don't Repeat Yourself)
 * Abstract the code to improve its readability making it less repetitive and more straight forward.
 * Find a compromise between in line code and function, classes and modules. Overusing modularization is also not helpful.

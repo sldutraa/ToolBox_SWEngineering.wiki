@@ -15,10 +15,10 @@
 
 
 **Modular Code** adds on to a clean code, it uses the principles of functions and modules written in a generic manner to be reused into the same file or even in different files import. (DRY - Don't Repeat Yourself)
-* Abstract the code to improve its readability making it less repetitive and more straight forward;
+* Abstract the code to improve its readability making it less repetitive;
 * Find a compromise between in line code and function, classes and modules. **Overusing modularization** is **not helpful**;
 * Functions with two or more actions are not recommended, a **function** shall perform **only one action**;
-* Functions usually work better by applying arbitrary variable names into their calculation procedure;
+* Functions shall contain arbitrary variable names into their calculation procedure;
 * Best practice: avoid using more than 2 arguments per function.
 
 

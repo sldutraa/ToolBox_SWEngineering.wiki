@@ -1,6 +1,6 @@
 **Clean Code** is crucial for collaboration within a team and enables a straight forward maintenance process. (Simple, Readable and Concise)
 * Use meaningful names - allows the necessity of comments to explain your variables.
-* * is_ / has_ for booleans
+  * is_ / has_ for booleans
 * * verbs for functions
 * * nouns for variables
 * Try to avoid abbreviations and single letters

@@ -21,7 +21,8 @@
 * Functions usually work better by applying arbitrary variable names into their calculation procedure.
 * Best practice: avoid using more than 2 arguments per function.
 
- 
+
+***
 
 **Refactoring** is essential to improve code structure. This also supports the learning process on how to become better in writing coding from beginning. This process consist on improving the code structure by applying modular and clean code practices without changing its functionality.
 

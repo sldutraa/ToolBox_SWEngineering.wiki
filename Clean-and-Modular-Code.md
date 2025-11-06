@@ -24,9 +24,11 @@
 
 ***
 
+** Efficient Code
+
 **Refactoring** is essential to improve code structure. This also supports the learning process on how to become better in writing code. This process consist of improving the code structure by applying modular and clean code practices without changing its functionality.
 
-**Optimizing code** is related to project requirements and may have two main aims:
+**Optimizing** is related to project requirements and may have two main aims:
 * Allow it to be executed faster;
 * Reduce the amount of space it requires to be stored (memory).
 

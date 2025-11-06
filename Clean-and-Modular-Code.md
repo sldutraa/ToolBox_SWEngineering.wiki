@@ -24,7 +24,7 @@
 
 ***
 
-** Efficient Code
+** Efficient Code**
 
 **Refactoring** is essential to improve code structure. This also supports the learning process on how to become better in writing code. This process consist of improving the code structure by applying modular and clean code practices without changing its functionality.
 

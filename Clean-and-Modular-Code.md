@@ -26,6 +26,15 @@
 
 **Refactoring** is essential to improve code structure. This also supports the learning process on how to become better in writing code. This process consist of improving the code structure by applying modular and clean code practices without changing its functionality.
 
+**Optimizing code** is related to project requirements and may have two main aims:
+* Allow it to be executed faster;
+* Reduce the amount of space it requires to be stored (memory).
+
+There are many out of the box functions available in any libraries such as numpy and pandas.
+As an example: Vector operations are desired over loops. Libraries can support you gain time with specific methods;
+Sets are more efficient than list in some cases. So, it is always worth to check what might be available out of the box to your specific topic. 
+
+
 These best practices ensure efficiency increase and support better code organization.
 
 

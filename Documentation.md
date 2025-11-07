@@ -8,7 +8,7 @@ Some examples of documentation levels are:
   * List the arguments with an explanation of it as well as the data type it shall receive;
   * Describe the output of the function and how it is obtained.
   
-Additional information can be find in the following links:
+   Additional information can be find in the following links:
 
 
 * **Project Level** - the well-known README file added into a project folder to give an overview about structure and main functionalities of the files.

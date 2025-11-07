@@ -16,7 +16,7 @@ Some examples of documentation levels are:
   * A list of files/code dependencies;
   * Clear instructions on how to use the files.
    
-   Two good examples of README: [scikit-learn](https://github.com/scikit-learn/scikit-learn) & [Bootstrap](https://github.com/twbs/bootstrap/blob/main/README.md)
+   Good examples of README: [scikit-learn](https://github.com/scikit-learn/scikit-learn) & [Bootstrap](https://github.com/twbs/bootstrap/blob/main/README.md)
 
 ***
 
@@ -29,3 +29,7 @@ Additionally, all the **work in progress shall be performed in a local branch**.
 
 Another good practice is to **commit changes with comments while working** in developing a task, it helps to track the evolution of the code, and in case something goes wrong or the results are not improving as expected you can easily check the log history and go back to the most suitable commit.
 
+**Merge Conflicts** can appear when two or more branches have changed the same file and pushed it. In this case it is necessary to instruct Git which change shall be taken.
+
+This [article](https://nvie.com/posts/a-successful-git-branching-model/) provides more information on how to deal with branches, tags and release control using Git. 
+  

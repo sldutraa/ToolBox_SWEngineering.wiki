@@ -29,7 +29,7 @@ Additionally, all the **work in progress shall be performed in a local branch**.
 
 Another good practice is to **commit changes with comments while working** in developing a task, it helps to track the evolution of the code, and in case something goes wrong or the results are not improving as expected you can easily check the log history and go back to the most suitable commit.
 
-**Merge Conflicts** can appear when two or more branches have changed the same file and pushed it. In this case it is necessary to instruct Git which change shall be taken.
+**Merge Conflicts** can appear when two or more branches have changed the same file and pushed it. In this case it is necessary to instruct Git which change shall be taken. More on Merge Conflicts [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts).
 
 This [article](https://nvie.com/posts/a-successful-git-branching-model/) provides more information on how to deal with branches, tags and release control using Git. 
   

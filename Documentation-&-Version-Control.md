@@ -1,4 +1,4 @@
-Documentation can be done for different proposals, also they might have different levels of detail and guidance.
+**Documentation** can be done for different proposals, also they might have different levels of detail and guidance.
 
 Some examples of documentation levels are:
 * **In-line Comments (#)**- basic comment(s) added to explain a specific line of your code;
@@ -18,5 +18,7 @@ Some examples of documentation levels are:
    
    Two good examples of README: [scikit-learn](https://github.com/scikit-learn/scikit-learn) & [Bootstrap](https://github.com/twbs/bootstrap/blob/main/README.md)
 
+***
 
+**Version Control**
 

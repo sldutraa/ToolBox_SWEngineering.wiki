@@ -8,7 +8,7 @@ Some examples of documentation levels are:
   * List the arguments with an explanation of it as well as the data type it shall receive;
   * Describe the output of the function and how it is obtained.
   
-   Additional information can be find in the following links:
+   Additional information can be find in the following links: [PEP257](https://peps.python.org/pep-0257/), [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html)
 
 
 * **Project Level** - the well-known README file added into a project folder to give an overview about structure and main functionalities of the files.

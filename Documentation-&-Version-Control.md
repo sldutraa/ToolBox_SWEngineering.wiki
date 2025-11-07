@@ -21,4 +21,10 @@ Some examples of documentation levels are:
 ***
 
 **Version Control**
+Good practices in versioning control include having besides the master also a development branch.
+* Master Branch: contain all stable, tested and verified versions of the project.
+* Development Branch: contain all work in progress and can also be used to originated other branches for different development tasks. 
 
+Additionally, all the work in progress shall be performed in a local branch. Merging/Pushing to remote branches are recommended only when code runs properly to avoid co-workers to face some issues.
+
+ 

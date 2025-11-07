@@ -25,7 +25,7 @@ Good practices in versioning control include having besides the master also a de
 * Master Branch: contain all stable, tested and verified versions of the project.
 * Development Branch: contain all work in progress and can also be used to originated other branches for different development tasks. 
 
-Additionally, all the work in progress shall be performed in a local branch. Merging/Pushing to remote branches are recommended only when code runs properly to avoid co-workers to face some issues.
+Additionally, all the **work in progress shall be performed in a local branch**. Merging/Pushing to remote branches are recommended only when code runs properly to avoid co-workers to face some issues.
 
-Another good practice is to commit changes with comments while working in developing a task, it helps to track the evolution of the code, and in case something goes wrong or the results are not improving as expected you can easily check the log history and go back to the most suitable commit.
+Another good practice is to **commit changes with comments while working** in developing a task, it helps to track the evolution of the code, and in case something goes wrong or the results are not improving as expected you can easily check the log history and go back to the most suitable commit.
 

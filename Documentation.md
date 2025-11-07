@@ -8,10 +8,15 @@ Some examples of documentation levels are:
   * List the arguments with an explanation of it as well as the data type it shall receive;
   * Describe the output of the function and how it is obtained.
   
-   Additional information in the following links: [PEP257](https://peps.python.org/pep-0257/), [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html)
+   Additional information in the following links: [PEP257](https://peps.python.org/pep-0257/) & [numpydoc](https://numpydoc.readthedocs.io/en/latest/format.html)
 
 
-* **Project Level** - the well-known README file added into a project folder to give an overview about structure and main functionalities of the files.
+* **Project Level** - the well-known README file added into a project folder to give an overview about structure and main functionalities of the files. It must contain at least:
+  * An explanation about the project and what it does;
+  * A list of files/code dependencies;
+  * Clear instructions on how to use the files.
+   
+   Two good examples of README: [scikit-learn](https://github.com/scikit-learn/scikit-learn) & [Bootstrap](https://github.com/twbs/bootstrap/blob/main/README.md)
 
 
 

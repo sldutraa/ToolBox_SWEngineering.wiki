@@ -5,11 +5,10 @@ There are some code issues which are straight-forward to figure out, for example
 Automated test is the solution for code analysis. "Debugging is really hard, but testing is really easy." 
 
 **Unit test model** - Basically an automated test
-Python standard library
-Infrastructure for well-structured tests
-
-Test Isolation property if unit test library:
-Tests does not affect each other
-A Test failure will not stop the execution of the next tests
+* Python standard library
+* Infrastructure for well-structured tests
+* Test Isolation property is provided by unit test library:
+> * Tests does not affect each other
+* > A Test failure will not stop the execution of the next tests
 
 **Mocks tool**

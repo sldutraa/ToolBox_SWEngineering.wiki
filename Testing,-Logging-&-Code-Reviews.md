@@ -11,7 +11,9 @@ Automated test is the solution for code analysis. Code tests shall be performed 
   * Tests does not affect each other
   * A Test failure will not stop the execution of the next tests
 
-Mock Library, py.test 
+Additional information available [here](https://www.youtube.com/watch?v=FxSsnHeWQBY), [slides](https://speakerdeck.com/pycon2014/getting-started-testing-by-ned-batchelder?slide=10).
+
+
 
 
 

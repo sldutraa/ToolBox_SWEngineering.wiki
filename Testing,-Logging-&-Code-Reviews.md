@@ -7,7 +7,7 @@ Automated test is the solution for code analysis. "Debugging is really hard, but
 **Unit test model** - Basically an automated test
 * Python standard library
 * Infrastructure for well-structured tests
-* Test Isolation property is provided by unit test library:
+* Test Isolation:
   * Tests does not affect each other
   * A Test failure will not stop the execution of the next tests
 

@@ -8,7 +8,7 @@ Automated test is the solution for code analysis. "Debugging is really hard, but
 * Python standard library
 * Infrastructure for well-structured tests
 * Test Isolation property is provided by unit test library:
-> * Tests does not affect each other
-* > A Test failure will not stop the execution of the next tests
+  * Tests does not affect each other
+  * A Test failure will not stop the execution of the next tests
 
 **Mocks tool**
